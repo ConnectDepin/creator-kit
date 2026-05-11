@@ -1,4 +1,4 @@
-# deconnect Creator Kit
+# Connect Machine Learning Creator Kit
 
 Create and manage federated learning rounds on deconnect.
 
